@@ -2,7 +2,7 @@
 """
 Created on Mon Dec 28 16:30:29 2020
 
-@author: BMCQ
+@author: BMCQ cool
 """
 
 #assignment1 Data science: Regex
